@@ -1,3 +1,6 @@
+// Note: byte-level line reversal — lines are split on LF bytes (0x0A)
+// only, so CR, BOM and NUL bytes are preserved untouched. Handles
+// trailing-newline, no-trailing-newline, and empty input correctly.
 // Reverse the lines of a file, byte for byte.
 //
 // Usage (brief mode):  node main.ts <input-file>   -> writes result to stdout
